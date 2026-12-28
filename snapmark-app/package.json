@@ -16,22 +16,22 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@milkdown/kit": "^7.25.0",
+    "@milkdown/kit": "^7.26.1",
     "@types/node": "^24.19.5",
-    "electron": "^45.7.0",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
-    "semantic-release": "^26.0.1",
+    "semantic-release": "^26.0.3",
     "typescript": "~6.0",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2"
   },
   "dependencies": {
     "electron-updater": "^6.8.11",
     "fabric": "^7.4.0",
-    "marked": "^18.4.2"
+    "marked": "^18.4.4"
   },
   "author": "Calvin Dudek",
   "repository": "github:cdudek/snapmark-mac",
